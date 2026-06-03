@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large datasets
+dataset/
+converted_pngs/
+pdf_invoices/
+raw_invoices/
+private_data/
+
+# Personal folders
+erp/
+mhuy_data/
+Qhuy_data/
+Nghia_data/
+Cuong_data/
+
+# Model outputs
+outputs/
+logs/
+checkpoints/
